@@ -11,7 +11,7 @@ I'm building [Aptence](https://aptence.app): financial modeling tests for financ
   - [A033485](https://oeis.org/A033485): Cloitre's constant for binary partitions is wrong; the limit is 2 log 2, not 1.64.
   - [A007820](https://oeis.org/A007820): Bala's conjecture on Stirling numbers, (2n+1)² divides S(2(2n+1), 2n+1), is true.
 
-  Also: a 2017 bound of Clark Kimberling fails, first at n = 2,977,771; Kimberling's conjecture on A045671 and A045672 holds, with the best possible bounds. Not refereed yet.
+  Also: a bound conjectured by Clark Kimberling fails, first at n = 2,977,771; Kimberling's conjecture on A045671 and A045672 holds, with the best possible bounds. Not refereed yet.
 - **New terms for Erdős problems** ([erdos-oeis-cells](https://github.com/joaquimmj/erdos-oeis-cells)): 55 new terms of [A038372](https://oeis.org/A038372) (Erdős #1062, a(69) to a(123)) and 15 of [A384927](https://oeis.org/A384927) (Erdős #327, a(5001) to a(5015)), each with a witness and a SAT proof checked by drat-trim.
 - **Erdős #939** ([code](https://github.com/joaquimmj/erdos-939)), still open: no coprime 4-powerful solution of a + b = c up to 9·10^18, and none at all when every prime of abc is at most 53; for r = 5, only the two known solutions up to 10^22.
 - **Erdős #901** ([code](https://github.com/joaquimmj/erdos901)), still open: certified search (CEGAR with ILP and SAT, DRAT proofs) for 6-uniform hypergraphs without Property B below 147 edges; none found, and the 147-edge Abbott–Moser construction is verified edge-critical.
