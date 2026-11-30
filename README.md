@@ -1,21 +1,20 @@
 ### Hi, I'm Joaquim
 
-I build AI tools for finance, and I study how LLM agents get numbers wrong. Economics and computer science student in Paris.
+I build AI tools for finance, I work on open problems in math, and I study how LLM agents get numbers wrong. Economics and computer science student in Paris.
 
-I'm building [Aptence](https://aptence.app): financial modeling tests for finance recruiting, graded automatically. Before that, I built [QuantAcademy](https://quantacademy.app) on my own, a finance interview prep platform with 5k users.
+I'm building [Aptence](https://aptence.app): financial modeling tests for finance recruiting, graded automatically. Candidates build real DCF and LBO models in a browser spreadsheet, and the server grades them on scenarios they never saw. Interviewed at YC for W27; a tech investment bank is piloting it on its next analyst hiring round. Before that, I built [QuantAcademy](https://quantacademy.app) on my own, a finance interview prep platform with 5k users.
 
-**Projects**
+**Math**
 
-- [deskstack](https://github.com/joaquimmj/deskstack): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
-- [freeterminal](https://github.com/joaquimmj/freeterminal): free US and European financial data for Claude, with the source of every number. One URL to paste.
-- [cellrush](https://github.com/joaquimmj/cellrush): Monkeytype for spreadsheets. Excel shortcuts against the clock, keyboard only.
-- [gapscout](https://github.com/joaquimmj/gapscout): finds problems worth building from real complaints and real search demand.
+- **OEIS** ([paper](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), [code](https://github.com/joaquimmj/oeis-conjectures)): open conjectures settled in 496 OEIS entries (461 true, 26 false, the rest mixed or partial), each re-checked by an independent program. Six results are now published in the OEIS ([A284364](https://oeis.org/A284364), [A284365](https://oeis.org/A284365), [A284366](https://oeis.org/A284366), [A045671](https://oeis.org/A045671), [A045672](https://oeis.org/A045672), [A284677](https://oeis.org/A284677)), and three more are with the editors:
+  - [A347171](https://oeis.org/A347171): the conjecture of Doche and Mendès France (2001) on the real roots of the Rudin–Shapiro polynomials is true, and all the roots are simple. The authors had checked it up to degree 200 but could not prove it.
+  - [A033485](https://oeis.org/A033485): Cloitre's constant for binary partitions is wrong; the limit is 2 log 2, not 1.64.
+  - [A007820](https://oeis.org/A007820): Bala's conjecture on Stirling numbers, (2n+1)² divides S(2(2n+1), 2n+1), is true.
 
-**Contributions**
-
-- [Firecrawl](https://github.com/firecrawl/firecrawl) (YC S22, 200k stars): the crawler billed links to uppercase files like `.JPG` as pages. [Fix](https://github.com/firecrawl/firecrawl/pull/5750) in review.
-- [Univer](https://github.com/dream-num/univer) (24k stars): I tested 500+ of its Excel functions against LibreOffice and found a formula engine crash and wrong results in SORT and in repeated range comparisons. [Two fixes](https://github.com/dream-num/univer/pulls?q=is%3Apr+author%3Ajoaquimmj+is%3Aopen) in review.
-- [TraceRoot](https://github.com/traceroot-ai/traceroot) (YC S25, 1.4k stars): five bugs in how it prices LLM calls ([issue](https://github.com/traceroot-ai/traceroot/issues/2937)). One [fix](https://github.com/traceroot-ai/traceroot/pull/2941) approved by the core team, to be merged after a rebase; another one was folded into the team's own fix.
+  Also: a 2017 bound of Clark Kimberling fails, first at n = 2,977,771; Kimberling's conjecture on A045671 and A045672 holds, with the best possible bounds. Not refereed yet.
+- **New terms for Erdős problems** ([erdos-oeis-cells](https://github.com/joaquimmj/erdos-oeis-cells)): 55 new terms of [A038372](https://oeis.org/A038372) (Erdős #1062, a(69) to a(123)) and 15 of [A384927](https://oeis.org/A384927) (Erdős #327, a(5001) to a(5015)), each with a witness and a SAT proof checked by drat-trim.
+- **Erdős #939** ([code](https://github.com/joaquimmj/erdos-939)), still open: no coprime 4-powerful solution of a + b = c up to 9·10^18, and none at all when every prime of abc is at most 53; for r = 5, only the two known solutions up to 10^22.
+- **Erdős #901** ([code](https://github.com/joaquimmj/erdos901)), still open: certified search (CEGAR with ILP and SAT, DRAT proofs) for 6-uniform hypergraphs without Property B below 147 edges; none found, and the 147-edge Abbott–Moser construction is verified edge-critical.
 
 **Research**
 
@@ -23,9 +22,17 @@ I'm building [Aptence](https://aptence.app): financial modeling tests for financ
 
 [innervoice](https://github.com/joaquimmj/innervoice): decoding words from brain signals (MEG) for a person the model has never seen, with at most 10 minutes of calibration, on top of the open MEG-XL foundation model. Early stage: full fine-tuning of the 150 s model now fits on two free T4 GPUs (8.8 + 6.0 GiB, against the 80 GB stated), and the accuracy reproduction is next.
 
-**Math**
+**Projects**
 
-- **OEIS** ([paper](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), [code](https://github.com/joaquimmj/oeis-conjectures)): proofs and disproofs of open conjectures in 331 OEIS entries (296 true, 29 false), each re-checked by an independent program. The main one: the conjecture of Doche and Mendès France (2001) on the real roots of the Rudin–Shapiro polynomials ([A347171](https://oeis.org/A347171)) is true, which the authors had checked up to degree 200 but could not prove. Also: a 2017 conjecture of Clark Kimberling is false, first at n = 2,977,771, now published in the OEIS ([A284365](https://oeis.org/A284365), [A284366](https://oeis.org/A284366)); Cloitre's constant for binary partitions is wrong (the limit is 2 log 2, [A033485](https://oeis.org/A033485)); and 80 of Kimberling's discrepancy bounds settled with exact values. Not refereed yet.
-- **Erdős problems**, both still open. [#939](https://github.com/joaquimmj/erdos-939): no coprime 4-powerful solution of a + b = c up to 9·10^18, and no 5-powerful one up to 10^20 besides the two known. [#901](https://github.com/joaquimmj/erdos901): certified search (CEGAR with ILP and SAT, DRAT proofs checked by drat-trim) for 6-uniform hypergraphs without Property B below 147 edges; none found, and the 147-edge Abbott–Moser construction is verified edge-critical.
+- [deskstack](https://github.com/joaquimmj/deskstack) (100+ stars): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
+- [freeterminal](https://github.com/joaquimmj/freeterminal): free US and European financial data for Claude, with the source of every number. One URL to paste.
+- [cellrush](https://github.com/joaquimmj/cellrush): Monkeytype for spreadsheets. Excel shortcuts against the clock, keyboard only.
+- [gapscout](https://github.com/joaquimmj/gapscout): finds problems worth building from real complaints and real search demand.
+
+**Contributions**
+
+- [Univer](https://github.com/dream-num/univer) (24k stars): I tested 500+ of its Excel functions against LibreOffice. My [fix](https://github.com/dream-num/univer/pull/8203) for SORT and SORTBY reordering tied values is merged; a [fix](https://github.com/dream-num/univer/pull/8202) for a formula-engine crash on repeated range comparisons is in review.
+- [Firecrawl](https://github.com/firecrawl/firecrawl) (YC S22, 200k stars): the crawler billed links to uppercase files like `.JPG` as pages. [Fix](https://github.com/firecrawl/firecrawl/pull/5750) in review.
+- [TraceRoot](https://github.com/traceroot-ai/traceroot) (YC S25, 1.4k stars): five bugs in how it prices LLM calls ([issue](https://github.com/traceroot-ai/traceroot/issues/2937)). One [fix](https://github.com/traceroot-ai/traceroot/pull/2941) approved by the core team; another one was folded into the team's own fix.
 
 Open to founding, growth and engineering roles at early-stage startups, full-time or internship, in SF or remote from Paris. Reach me on [LinkedIn](https://www.linkedin.com/in/joaquimmanjijung/).
