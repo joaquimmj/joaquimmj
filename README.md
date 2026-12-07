@@ -6,10 +6,10 @@ I'm building [Aptence](https://aptence.app): financial modeling tests for financ
 
 **Math** (all preprints, not refereed yet)
 
-- **OEIS** ([paper](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), [code](https://github.com/joaquimmj/oeis-conjectures)): open conjectures settled in 509 OEIS entries (472 true, 29 false, the rest mixed), each re-checked by an independent program. Six results are now published in the OEIS ([A284364](https://oeis.org/A284364), [A284365](https://oeis.org/A284365), [A284366](https://oeis.org/A284366), [A045671](https://oeis.org/A045671), [A045672](https://oeis.org/A045672), [A284677](https://oeis.org/A284677)), and three more are with the editors:
-  - [A347171](https://oeis.org/A347171) ([note](https://github.com/joaquimmj/oeis-conjectures/blob/main/conjectures/A347171/paper/note.pdf)): the conjecture of Doche and Mendès France (2001) on the real roots of the Rudin–Shapiro polynomials is true, and all the roots are simple. The authors had checked it up to degree 200 but could not prove it.
-  - [A033485](https://oeis.org/A033485): Cloitre's constant for binary partitions is wrong; the limit is 2 log 2, not 1.64.
-  - [A007820](https://oeis.org/A007820): Bala's conjecture on Stirling numbers, (2n+1)² divides S(2(2n+1), 2n+1), is true.
+- **OEIS** ([paper](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), [code](https://github.com/joaquimmj/oeis-conjectures)): open conjectures settled in 509 OEIS entries (472 true, 29 false, the rest mixed), each re-checked by an independent program. Eight results are now published in the OEIS ([A284364](https://oeis.org/A284364), [A284365](https://oeis.org/A284365), [A284366](https://oeis.org/A284366), [A045671](https://oeis.org/A045671), [A045672](https://oeis.org/A045672), [A284677](https://oeis.org/A284677), [A347171](https://oeis.org/A347171), [A007820](https://oeis.org/A007820)), and one more is with the editors:
+  - [A347171](https://oeis.org/A347171) ([note](https://github.com/joaquimmj/oeis-conjectures/blob/main/conjectures/A347171/paper/note.pdf)): the conjecture of Doche and Mendès France (2001) on the real roots of the Rudin–Shapiro polynomials is true, and all the roots are simple. The authors had checked it up to degree 200 but could not prove it. Published.
+  - [A007820](https://oeis.org/A007820): Bala's conjecture on Stirling numbers, (2n+1)² divides S(2(2n+1), 2n+1), is true. Published.
+  - [A033485](https://oeis.org/A033485): Cloitre's constant for binary partitions is wrong; the limit is 2 log 2, not 1.64. With the editors.
 
   Also: a bound conjectured by Clark Kimberling fails, first at n = 2,977,771; Kimberling's conjecture on A045671 and A045672 holds, with the best possible bounds ([note](https://github.com/joaquimmj/oeis-conjectures/blob/main/conjectures/kimberling/paper/note.pdf)).
 - **Erdős #1159** ([paper](https://github.com/joaquimmj/erdos-1159/blob/main/paper/paper.pdf), [code](https://github.com/joaquimmj/erdos-1159)), still open: is there a constant C such that every finite projective plane has a set of points meeting every line in 1 to C points? The minimum such set of PG(2,11) meeting every line at most 4 times has 21 points, so Klein's configuration is optimal (the last case uses two lemmas from the polynomial method; an independent SAT check is running). In PG(2,13), the smallest open case, such a set would have 24 to 34 points, falls into 24 explicit cases (three closed so far, the others running with DRAT-checked proofs), and no such set is invariant under a non-trivial collineation. No plane quartic blocks every line for q = 11, 13, 17, 19, answering a question of Asgarli, Ghioca and Yip for 11, 13 and 17.
@@ -25,7 +25,7 @@ I'm building [Aptence](https://aptence.app): financial modeling tests for financ
 
 **Projects**
 
-- [deskstack](https://github.com/joaquimmj/deskstack) (100+ stars): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
+- [deskstack](https://github.com/joaquimmj/deskstack) (![stars](https://img.shields.io/github/stars/joaquimmj/deskstack?style=flat&label=stars)): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
 - [freeterminal](https://github.com/joaquimmj/freeterminal): free US and European financial data for Claude, with the source of every number. One URL to paste.
 - [cellrush](https://github.com/joaquimmj/cellrush): Monkeytype for spreadsheets. Excel shortcuts against the clock, keyboard only.
 - [gapscout](https://github.com/joaquimmj/gapscout): finds problems worth building from real complaints and real search demand.
