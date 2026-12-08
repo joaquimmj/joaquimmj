@@ -25,7 +25,7 @@ I'm building [Aptence](https://aptence.app): financial modeling tests for financ
 
 **Projects**
 
-- [deskstack](https://github.com/joaquimmj/deskstack) (![stars](https://img.shields.io/github/stars/joaquimmj/deskstack?style=flat&label=stars)): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
+- [deskstack](https://github.com/joaquimmj/deskstack): an AI deal team inside Claude. It builds the model, checks every number against the filings and flags what a human should review.
 - [freeterminal](https://github.com/joaquimmj/freeterminal): free US and European financial data for Claude, with the source of every number. One URL to paste.
 - [cellrush](https://github.com/joaquimmj/cellrush): Monkeytype for spreadsheets. Excel shortcuts against the clock, keyboard only.
 - [gapscout](https://github.com/joaquimmj/gapscout): finds problems worth building from real complaints and real search demand.
