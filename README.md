@@ -4,6 +4,18 @@ I build AI tools for finance, I work on open problems in math, and I study how L
 
 I'm building [Aptence](https://aptence.app): financial modeling tests for finance recruiting, graded automatically. Candidates build real DCF and LBO models in a browser spreadsheet, and the server grades them on scenarios they never saw. Interviewed at YC for W27; a tech investment bank is piloting it on its next analyst hiring round. Before that, I built [QuantAcademy](https://quantacademy.app) on my own, a finance interview prep platform with 5k users.
 
+**Papers** (preprints, not refereed yet)
+
+- [The plane PG(2,13) has no cap-4 blocking set: c(PG(2,13)) = 5](https://github.com/joaquimmj/erdos-1159/blob/main/paper/pg13/main.pdf), Erdős #1159, 2026
+- [Blocking sets of small line intersection in PG(2,11) and PG(2,13): counting certificates, symmetry, and SAT reductions](https://github.com/joaquimmj/erdos-1159/blob/main/paper/paper.pdf), Erdős #1159, working notes, 2026
+- [The real roots of the Rudin–Shapiro weight polynomials: proof of a conjecture of Doche and Mendès France](https://arxiv.org/abs/2612.15830), arXiv:2612.15830 [math.CO], 2026
+- [Proofs and disproofs of conjectures in 509 OEIS entries](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), 2026
+- [Kimberling's discrepancy conjectures for morphic words](https://github.com/joaquimmj/oeis-conjectures/blob/main/conjectures/kimberling/paper/note.pdf), 2026
+- [On Erdős Problem 939: computations, identities and obstructions](https://github.com/joaquimmj/erdos-939/blob/main/paper/erdos939.pdf), 2026
+- [Certified values of extremal divisibility sequences attached to Erdős problems (#1062, #327)](https://github.com/joaquimmj/erdos-oeis-cells/blob/main/paper/paper.pdf), 2026
+- [Filling the Gaps: How Often Do LLM Agents Misreport Figures When They Build Financial Models?](https://github.com/joaquimmj/deskstack/blob/main/bench/paper/deskstack-bench.pdf), 2026
+- [Ten Minutes of Shared Listening: Label-Free Functional Alignment for Timing-Free MEG Word Decoding in New Subjects](https://github.com/joaquimmj/innervoice/blob/main/drafts/paper/main.pdf), 2026
+
 **Math** (all preprints, not refereed yet)
 
 - **OEIS** ([paper](https://github.com/joaquimmj/oeis-conjectures/blob/main/paper/draft.pdf), [code](https://github.com/joaquimmj/oeis-conjectures)): open conjectures settled in 509 OEIS entries (472 true, 29 false, the rest mixed), each re-checked by an independent program. Eight results are now published in the OEIS ([A284364](https://oeis.org/A284364), [A284365](https://oeis.org/A284365), [A284366](https://oeis.org/A284366), [A045671](https://oeis.org/A045671), [A045672](https://oeis.org/A045672), [A284677](https://oeis.org/A284677), [A347171](https://oeis.org/A347171), [A007820](https://oeis.org/A007820)), and one more is with the editors:
